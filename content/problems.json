@@ -1,0 +1,213 @@
+{
+  "checked": "2026-12-24",
+  "note": "Signs, limits and steps come from the linked pages. The recheck days are our own choice. No agronomist has reviewed this file yet.",
+  "crops": {
+    "paddy": {
+      "maxDays": 220
+    },
+    "cotton": {
+      "maxDays": 300
+    },
+    "tomato": {
+      "maxDays": 240
+    }
+  },
+  "problems": [
+    {
+      "id": "paddy-blast",
+      "crop": "paddy",
+      "amount": "spread",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "IRRI Rice Knowledge Bank",
+          "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/blast-leaf-collar"
+        }
+      ]
+    },
+    {
+      "id": "paddy-blight",
+      "crop": "paddy",
+      "amount": "spread",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "IRRI Rice Knowledge Bank",
+          "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/bacterial-blight"
+        }
+      ]
+    },
+    {
+      "id": "paddy-sheath",
+      "crop": "paddy",
+      "amount": "spread",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "IRRI Rice Knowledge Bank",
+          "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/sheath-blight"
+        }
+      ]
+    },
+    {
+      "id": "paddy-borer",
+      "crop": "paddy",
+      "amount": "spread",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "IRRI Rice Knowledge Bank",
+          "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/insects/item/stem-borer"
+        }
+      ]
+    },
+    {
+      "id": "paddy-hopper",
+      "crop": "paddy",
+      "amount": "count",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "IRRI Rice Knowledge Bank",
+          "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/insects/item/planthopper"
+        }
+      ]
+    },
+    {
+      "id": "cotton-pink",
+      "crop": "cotton",
+      "amount": "count",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "Tamil Nadu Agricultural University",
+          "url": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_2.html"
+        },
+        {
+          "name": "Tamil Nadu Agricultural University",
+          "url": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_1.html"
+        }
+      ]
+    },
+    {
+      "id": "cotton-boll",
+      "crop": "cotton",
+      "amount": "count",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "Tamil Nadu Agricultural University",
+          "url": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_1.html"
+        }
+      ]
+    },
+    {
+      "id": "cotton-whitefly",
+      "crop": "cotton",
+      "amount": "count",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "Tamil Nadu Agricultural University",
+          "url": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_13.html"
+        }
+      ]
+    },
+    {
+      "id": "cotton-leafhopper",
+      "crop": "cotton",
+      "amount": "count",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "Tamil Nadu Agricultural University",
+          "url": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_10.html"
+        }
+      ]
+    },
+    {
+      "id": "cotton-aphid",
+      "crop": "cotton",
+      "amount": "count",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "Tamil Nadu Agricultural University",
+          "url": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_11.html"
+        }
+      ]
+    },
+    {
+      "id": "tomato-early",
+      "crop": "tomato",
+      "amount": "spread",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/agriculture/tomato/early-blight/"
+        },
+        {
+          "name": "ICAR-NCIPM leaflet, Tomato and Cabbage",
+          "url": "https://nriipm.res.in/NCIPMPDFs/Publication/TomatoCabbage_eng_.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tomato-late",
+      "crop": "tomato",
+      "amount": "spread",
+      "recheck": 3,
+      "sources": [
+        {
+          "name": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/agriculture/tomato/late-blight/"
+        },
+        {
+          "name": "ICAR-NCIPM leaflet, Tomato and Cabbage",
+          "url": "https://nriipm.res.in/NCIPMPDFs/Publication/TomatoCabbage_eng_.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tomato-curl",
+      "crop": "tomato",
+      "amount": "spread",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "ICAR-NCIPM leaflet, Tomato and Cabbage",
+          "url": "https://nriipm.res.in/NCIPMPDFs/Publication/TomatoCabbage_eng_.pdf"
+        },
+        {
+          "name": "UC Statewide IPM Program",
+          "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"
+        }
+      ]
+    },
+    {
+      "id": "tomato-borer",
+      "crop": "tomato",
+      "amount": "count",
+      "recheck": 7,
+      "sources": [
+        {
+          "name": "ICAR-NCIPM leaflet, Tomato and Cabbage",
+          "url": "https://nriipm.res.in/NCIPMPDFs/Publication/TomatoCabbage_eng_.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tomato-damping",
+      "crop": "tomato",
+      "amount": "spread",
+      "recheck": 3,
+      "sources": [
+        {
+          "name": "ICAR-NCIPM leaflet, Tomato and Cabbage",
+          "url": "https://nriipm.res.in/NCIPMPDFs/Publication/TomatoCabbage_eng_.pdf"
+        }
+      ]
+    }
+  ]
+}

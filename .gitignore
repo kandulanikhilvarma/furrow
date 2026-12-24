@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vercel/
+.claude/
+*.log
+.env*
+sources/
+.playwright-mcp/
+look/
+art/film/.tmp/

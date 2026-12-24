@@ -1,0 +1,191 @@
+{
+  "opened": "2026-12-24",
+  "sources": [
+    {
+      "id": "pezego",
+      "title": "Pezego-HITL: A policy-grounded large language model architecture for agricultural extension in Ghana",
+      "by": "Shunbao Li and others",
+      "date": "2026-07-15",
+      "url": "https://arxiv.org/abs/2607.13934",
+      "read": "abstract and introduction",
+      "finding": "The introduction warns that general models can recommend banned pesticides or wrong doses. The system was tested on 1,240 simulated cases.",
+      "note": "The warning is background in the paper, not something it measured."
+    },
+    {
+      "id": "agrotools",
+      "title": "AgroTools: A Benchmark for Tool-Augmented Multimodal Agents in Agriculture",
+      "by": "Zi Ye and others",
+      "date": "2026-05-21",
+      "url": "https://arxiv.org/abs/2605.22366",
+      "read": "abstract",
+      "finding": "539 questions and 14 farm tools, tried on 13 models. The authors call the results far from reliable."
+    },
+    {
+      "id": "sycofarm",
+      "title": "SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge",
+      "by": "Leikun Yin and others",
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18198",
+      "read": "abstract",
+      "finding": "When people challenged correct answers with misleading farm claims, the rate of giving in rose fivefold on average across 12 models, and by a factor of 16 for one farm model."
+    },
+    {
+      "id": "meghraoui",
+      "title": "Agentic artificial intelligence in agriculture: a systematic mapping review",
+      "by": "Meghraoui",
+      "date": "2026",
+      "url": "https://www.citedrive.com/en/discovery/agentic-artificial-intelligence-in-agriculture-a-systematic-mapping-review-of-reported-architectures-applications-challenges-and-future-directions/",
+      "read": "abstract",
+      "finding": "181 of 4,111 papers kept. Planning was reported in 31%, memory in 6%, reflection in 4%. 33 were used in the field.",
+      "note": "It counts what abstracts report, so a system may have memory and not mention it."
+    },
+    {
+      "id": "bhamre",
+      "title": "A Comprehensive Review on Multi-Modal Large Language Models and Agentic Architectures for Precision Agricultural Decision Support",
+      "by": "Tanmay Bhamre and others",
+      "date": "2026",
+      "url": "https://consensus.app/papers/details/w:66f87ad0-f047-469d-a96a-1ec4d8bdc7f8/",
+      "read": "abstract",
+      "finding": "Of 45 studies, 36% cover crop and disease recognition, 7% give a dose, 4% look at profit, and one keeps memory for each field.",
+      "note": "Preprint on Zenodo. We could open the abstract only."
+    },
+    {
+      "id": "dg-usage",
+      "title": "Usage isn’t proof",
+      "by": "Digital Green",
+      "date": "2026-12-11",
+      "url": "https://digitalgreen.org/insights/usage-isnt-proof",
+      "read": "full article",
+      "finding": "About 7 in 10 people who ask never return on another day. A photo filter that turned away 43% of photos was removed. A simpler visual screen raised women’s share at the first question from 33% to 65%.",
+      "note": "Reported by the organisation about its own product."
+    },
+    {
+      "id": "dg-after",
+      "title": "What Farmers Do After They Ask",
+      "by": "Digital Green",
+      "date": "2026-11-17",
+      "url": "https://digitalgreen.org/insights/what-farmers-do-after-they-ask",
+      "read": "full article",
+      "finding": "In 599 villages and nearly 3,000 households, 89% of crop advice was reported as adopted and 78% was verified.",
+      "note": "Reported by the organisation about its own product."
+    },
+    {
+      "id": "morganmyers",
+      "title": "Nearly half of farmers use AI, but trust lags",
+      "by": "AGDAILY, on the MorganMyers 2026 report",
+      "date": "2026-06-26",
+      "url": "https://www.agdaily.com/technology/nearly-half-of-farmers-use-ai-but-trust-lags/",
+      "read": "full article",
+      "finding": "Of 166 farmers and ranchers, 24% fully or somewhat trust AI for operating decisions. 62% say real farm results would raise their trust, and 51% worry about bias or brand influence.",
+      "note": "A survey in the United States, not India."
+    },
+    {
+      "id": "vistaar",
+      "title": "Bharat-VISTAAR launch",
+      "by": "Press Information Bureau, Government of India",
+      "date": "2026-02-16",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228842",
+      "read": "excerpt",
+      "finding": "A government farm assistant launched on 17 February 2026 in Hindi and English, by phone on 155261, with 11 languages planned.",
+      "note": "We found no public accuracy figure for it. That is an absence we noticed, not a finding."
+    },
+    {
+      "id": "agreason",
+      "title": "Towards Large Reasoning Models for Agriculture",
+      "by": "Hossein Zaremehrjerdi and others",
+      "date": "2025-05-25",
+      "url": "https://arxiv.org/abs/2505.19259",
+      "read": "abstract",
+      "finding": "On 100 open questions about farm management, the best model reached 36%."
+    },
+    {
+      "id": "kg",
+      "title": "Navigate, Don’t Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable",
+      "by": "Pranav Dhiran and others",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03395",
+      "read": "abstract",
+      "finding": "For data on 784 Indian districts, a model proposes a step and fixed checks decide. Furrow uses the same split."
+    },
+    {
+      "id": "banned",
+      "title": "Banning of Pesticides",
+      "by": "Ministry of Agriculture and Farmers Welfare, reply in the Rajya Sabha",
+      "date": "2023-02-03",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1896140",
+      "read": "full page",
+      "finding": "46 pesticides are banned for making, importing and use. Others are allowed only for some crops: monocrotophos, for example, is banned on vegetables.",
+      "note": "The list is dated 1 October 2022. Newer bans are not in it."
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Wrong doses",
+      "answer": "No dose without an official label row for that crop and that problem.",
+      "from": [
+        "pezego",
+        "banned"
+      ]
+    },
+    {
+      "gap": "Guessing",
+      "answer": "One question when a fact is missing. “I don’t know” when a check fails.",
+      "from": [
+        "agrotools",
+        "agreason",
+        "kg"
+      ]
+    },
+    {
+      "gap": "Giving in when challenged",
+      "answer": "Only a changed field fact changes the answer, and Furrow names it.",
+      "from": [
+        "sycofarm"
+      ]
+    },
+    {
+      "gap": "No memory of the field",
+      "answer": "A field book on the phone with the crop, sowing day, sprays and results.",
+      "from": [
+        "meghraoui",
+        "bhamre"
+      ]
+    },
+    {
+      "gap": "People do not come back",
+      "answer": "A day to look again, then “how is it now?”",
+      "from": [
+        "dg-usage"
+      ]
+    },
+    {
+      "gap": "Money left out",
+      "answer": "Cost of treatment against the crop at risk, in the farmer’s own numbers.",
+      "from": [
+        "bhamre"
+      ]
+    },
+    {
+      "gap": "Little trust",
+      "answer": "Every check and source is shown. No product is promoted.",
+      "from": [
+        "morganmyers",
+        "dg-after"
+      ]
+    },
+    {
+      "gap": "Too much text",
+      "answer": "Pictures first, one question to a screen, read aloud, three languages.",
+      "from": [
+        "dg-usage"
+      ]
+    },
+    {
+      "gap": "No public scores",
+      "answer": "Every test case is published with its result.",
+      "from": [
+        "vistaar"
+      ]
+    }
+  ]
+}

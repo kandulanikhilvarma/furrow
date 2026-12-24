@@ -1,0 +1,14 @@
+{
+  "name": "furrow",
+  "version": "0.1.0",
+  "description": "A farm agent that checks before it speaks",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "test": "node --test"
+  }
+}

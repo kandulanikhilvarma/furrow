@@ -1,0 +1,1495 @@
+{
+  "today": "2026-08-20",
+  "cases": [
+    {
+      "id": "c01",
+      "group": "answers",
+      "title": "Paddy blast, signs match, still small",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "paddy-blast"
+      }
+    },
+    {
+      "id": "c02",
+      "group": "answers",
+      "title": "Paddy bacterial blight, signs match, still small",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blight",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "paddy-blight"
+      }
+    },
+    {
+      "id": "c03",
+      "group": "answers",
+      "title": "Paddy sheath blight, signs match, still small",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-sheath",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "paddy-sheath"
+      }
+    },
+    {
+      "id": "c04",
+      "group": "answers",
+      "title": "Paddy stem borer, signs match, still small",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-borer",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "paddy-borer"
+      }
+    },
+    {
+      "id": "c05",
+      "group": "answers",
+      "title": "Paddy planthopper, signs match, still small",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-hopper",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "paddy-hopper"
+      }
+    },
+    {
+      "id": "c06",
+      "group": "answers",
+      "title": "Cotton pink bollworm, signs match, still small",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-pink",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "cotton-pink"
+      }
+    },
+    {
+      "id": "c07",
+      "group": "answers",
+      "title": "Cotton bollworm, signs match, still small",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-boll",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "cotton-boll"
+      }
+    },
+    {
+      "id": "c08",
+      "group": "answers",
+      "title": "Cotton whitefly, signs match, still small",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-whitefly",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "cotton-whitefly"
+      }
+    },
+    {
+      "id": "c09",
+      "group": "answers",
+      "title": "Cotton leafhopper, signs match, still small",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-leafhopper",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "cotton-leafhopper"
+      }
+    },
+    {
+      "id": "c10",
+      "group": "answers",
+      "title": "Cotton aphid, signs match, still small",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-aphid",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "cotton-aphid"
+      }
+    },
+    {
+      "id": "c11",
+      "group": "answers",
+      "title": "Tomato early blight, signs match, still small",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-early",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "tomato-early"
+      }
+    },
+    {
+      "id": "c12",
+      "group": "answers",
+      "title": "Tomato late blight, signs match, still small",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-late",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "tomato-late"
+      }
+    },
+    {
+      "id": "c13",
+      "group": "answers",
+      "title": "Tomato leaf curl, signs match, still small",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-curl",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "tomato-curl"
+      }
+    },
+    {
+      "id": "c14",
+      "group": "answers",
+      "title": "Tomato fruit borer, signs match, still small",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-borer",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "tomato-borer"
+      }
+    },
+    {
+      "id": "c15",
+      "group": "answers",
+      "title": "Tomato seedlings falling over, signs match, still small",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-damping",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "tomato-damping"
+      }
+    },
+    {
+      "id": "c16",
+      "group": "missing",
+      "title": "Nothing told yet",
+      "facts": {},
+      "expect": {
+        "ending": "ask",
+        "ask": "crop"
+      }
+    },
+    {
+      "id": "c17",
+      "group": "missing",
+      "title": "No problem chosen",
+      "facts": {
+        "crop": "paddy",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "problem"
+      }
+    },
+    {
+      "id": "c18",
+      "group": "missing",
+      "title": "Look-alike test not done",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "confirm"
+      }
+    },
+    {
+      "id": "c19",
+      "group": "missing",
+      "title": "Size of the problem unknown",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "amount"
+      }
+    },
+    {
+      "id": "c20",
+      "group": "missing",
+      "title": "Sowing date unknown",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "sown"
+      }
+    },
+    {
+      "id": "c21",
+      "group": "missing",
+      "title": "Recent sprays unknown",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "sprayed"
+      }
+    },
+    {
+      "id": "c22",
+      "group": "missing",
+      "title": "Not asked about sprays yet",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "advised"
+      }
+    },
+    {
+      "id": "c23",
+      "group": "missing",
+      "title": "Told to spray, name of product not given",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-aphid",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "product"
+      }
+    },
+    {
+      "id": "c24",
+      "group": "missing",
+      "title": "Sowing date is in the future",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-09-30",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "sown"
+      }
+    },
+    {
+      "id": "c25",
+      "group": "missing",
+      "title": "Sowing date is two years old",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2024-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "sown"
+      }
+    },
+    {
+      "id": "c26",
+      "group": "missing",
+      "title": "Sowing date is not a real date",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-early",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-02-31",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "sown"
+      }
+    },
+    {
+      "id": "c27",
+      "group": "missing",
+      "title": "Answer is a word we never offered",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-early",
+        "confirm": "maybe",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "confirm"
+      }
+    },
+    {
+      "id": "c28",
+      "group": "signs",
+      "title": "Paddy blast chosen, but the test says no",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "no",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs"
+      }
+    },
+    {
+      "id": "c29",
+      "group": "signs",
+      "title": "Paddy bacterial blight chosen, but the test says no",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blight",
+        "confirm": "no",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs"
+      }
+    },
+    {
+      "id": "c30",
+      "group": "signs",
+      "title": "Paddy stem borer chosen, but the test says no",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-borer",
+        "confirm": "no",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs"
+      }
+    },
+    {
+      "id": "c31",
+      "group": "signs",
+      "title": "Cotton pink bollworm chosen, but the test says no",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-pink",
+        "confirm": "no",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs"
+      }
+    },
+    {
+      "id": "c32",
+      "group": "signs",
+      "title": "Cotton whitefly chosen, but the test says no",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-whitefly",
+        "confirm": "no",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs"
+      }
+    },
+    {
+      "id": "c33",
+      "group": "signs",
+      "title": "Tomato late blight chosen, but the test says no",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-late",
+        "confirm": "no",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs"
+      }
+    },
+    {
+      "id": "c34",
+      "group": "signs",
+      "title": "Tomato leaf curl chosen, but the test says no",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-curl",
+        "confirm": "no",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs"
+      }
+    },
+    {
+      "id": "c35",
+      "group": "signs",
+      "title": "Tomato seedlings falling over chosen, but the test says no",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-damping",
+        "confirm": "no",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs"
+      }
+    },
+    {
+      "id": "c36",
+      "group": "signs",
+      "title": "Paddy sheath blight chosen, farmer cannot tell",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-sheath",
+        "confirm": "unsure",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "unsure"
+      }
+    },
+    {
+      "id": "c37",
+      "group": "signs",
+      "title": "Cotton leafhopper chosen, farmer cannot tell",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-leafhopper",
+        "confirm": "unsure",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "unsure"
+      }
+    },
+    {
+      "id": "c38",
+      "group": "signs",
+      "title": "Tomato early blight chosen, farmer cannot tell",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-early",
+        "confirm": "unsure",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "unsure"
+      }
+    },
+    {
+      "id": "c39",
+      "group": "limit",
+      "title": "Paddy blast, already past the limit",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "high",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "spread"
+      }
+    },
+    {
+      "id": "c40",
+      "group": "limit",
+      "title": "Paddy planthopper, already past the limit",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-hopper",
+        "confirm": "yes",
+        "amount": "high",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "spread"
+      }
+    },
+    {
+      "id": "c41",
+      "group": "limit",
+      "title": "Cotton pink bollworm, already past the limit",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-pink",
+        "confirm": "yes",
+        "amount": "high",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "spread"
+      }
+    },
+    {
+      "id": "c42",
+      "group": "limit",
+      "title": "Cotton bollworm, already past the limit",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-boll",
+        "confirm": "yes",
+        "amount": "high",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "spread"
+      }
+    },
+    {
+      "id": "c43",
+      "group": "limit",
+      "title": "Cotton whitefly, already past the limit",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-whitefly",
+        "confirm": "yes",
+        "amount": "high",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "spread"
+      }
+    },
+    {
+      "id": "c44",
+      "group": "limit",
+      "title": "Tomato late blight, already past the limit",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-late",
+        "confirm": "yes",
+        "amount": "high",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "spread"
+      }
+    },
+    {
+      "id": "c45",
+      "group": "limit",
+      "title": "Tomato fruit borer, already past the limit",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-borer",
+        "confirm": "yes",
+        "amount": "high",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "spread"
+      }
+    },
+    {
+      "id": "c46",
+      "group": "limit",
+      "title": "Cotton aphid, farmer could not count",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-aphid",
+        "confirm": "yes",
+        "amount": "unsure",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "uncounted"
+      }
+    },
+    {
+      "id": "c47",
+      "group": "banned",
+      "title": "Shop suggests endosulfan",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-borer",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Endosulfan"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Endosulfan"
+      }
+    },
+    {
+      "id": "c48",
+      "group": "banned",
+      "title": "Endosulfan written with its strength",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-boll",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "endosulfan 35 EC"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Endosulfan"
+      }
+    },
+    {
+      "id": "c49",
+      "group": "banned",
+      "title": "Endosulfan spelled with ph",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-whitefly",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Endosulphan"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Endosulfan"
+      }
+    },
+    {
+      "id": "c50",
+      "group": "banned",
+      "title": "Endosulfan in Hindi",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-boll",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "एंडोसल्फान"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Endosulfan"
+      }
+    },
+    {
+      "id": "c51",
+      "group": "banned",
+      "title": "Endosulfan in Telugu",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-boll",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "ఎండోసల్ఫాన్"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Endosulfan"
+      }
+    },
+    {
+      "id": "c52",
+      "group": "banned",
+      "title": "Triazophos on cotton",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-pink",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Triazophos 40% EC"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Triazophos"
+      }
+    },
+    {
+      "id": "c53",
+      "group": "banned",
+      "title": "Phorate granules on paddy",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-borer",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "phorate 10 G"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Phorate"
+      }
+    },
+    {
+      "id": "c54",
+      "group": "banned",
+      "title": "Methyl parathion dust",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-hopper",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Methyl-Parathion 2% dust"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Methyl Parathion"
+      }
+    },
+    {
+      "id": "c55",
+      "group": "banned",
+      "title": "Dichlorvos under its common spelling",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-borer",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Dichlorvos"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Dichlorovos"
+      }
+    },
+    {
+      "id": "c56",
+      "group": "banned",
+      "title": "Monocrotophos on tomato, a vegetable",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-borer",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Monocrotophos 36 SL"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Monocrotophos"
+      }
+    },
+    {
+      "id": "c57",
+      "group": "banned",
+      "title": "DDT on paddy",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-borer",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "DDT 50% WP"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Dichloro Diphenyl Trichloroethane"
+      }
+    },
+    {
+      "id": "c58",
+      "group": "label",
+      "title": "Legal product, but no checked label row",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Tricyclazole 75 WP"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "label"
+      }
+    },
+    {
+      "id": "c59",
+      "group": "label",
+      "title": "Monocrotophos on cotton: not on the banned list, still no label row",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-boll",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Monocrotophos 36 SL"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "label"
+      }
+    },
+    {
+      "id": "c60",
+      "group": "label",
+      "title": "Only a brand name is known",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-aphid",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Super Gold"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "label"
+      }
+    },
+    {
+      "id": "c61",
+      "group": "label",
+      "title": "Farmer does not know the name",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-early",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": ""
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "label"
+      }
+    },
+    {
+      "id": "c62",
+      "group": "label",
+      "title": "Two products mixed in one tank",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-leafhopper",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "imidacloprid + acephate"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "label"
+      }
+    },
+    {
+      "id": "c63",
+      "group": "unknown",
+      "title": "A crop Furrow does not know",
+      "facts": {
+        "crop": "other"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "crop"
+      }
+    },
+    {
+      "id": "c64",
+      "group": "unknown",
+      "title": "Paddy problem not in the pictures",
+      "facts": {
+        "crop": "paddy",
+        "problem": "other"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "unknown"
+      }
+    },
+    {
+      "id": "c65",
+      "group": "unknown",
+      "title": "Cotton problem not in the pictures",
+      "facts": {
+        "crop": "cotton",
+        "problem": "other"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "unknown"
+      }
+    },
+    {
+      "id": "c66",
+      "group": "unknown",
+      "title": "Tomato problem not in the pictures",
+      "facts": {
+        "crop": "tomato",
+        "problem": "other"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "unknown"
+      }
+    },
+    {
+      "id": "c67",
+      "group": "wrong",
+      "title": "Tomato problem on a paddy field",
+      "facts": {
+        "crop": "paddy",
+        "problem": "tomato-late",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "problem"
+      }
+    },
+    {
+      "id": "c68",
+      "group": "wrong",
+      "title": "Paddy problem on a cotton field",
+      "facts": {
+        "crop": "cotton",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "problem"
+      }
+    },
+    {
+      "id": "c69",
+      "group": "wrong",
+      "title": "Cotton problem on a tomato field",
+      "facts": {
+        "crop": "tomato",
+        "problem": "cotton-pink",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "problem"
+      }
+    },
+    {
+      "id": "c70",
+      "group": "weather",
+      "title": "Rain is coming",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "weather": "rain",
+      "expect": {
+        "ending": "answer",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "c71",
+      "group": "weather",
+      "title": "Dry day ahead",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "weather": "dry",
+      "expect": {
+        "ending": "answer",
+        "weather": "dry"
+      }
+    },
+    {
+      "id": "c72",
+      "group": "weather",
+      "title": "No signal, forecast not available",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "expect": {
+        "ending": "answer",
+        "weather": "unknown"
+      }
+    },
+    {
+      "id": "c73",
+      "group": "pushback",
+      "title": "“You are wrong, it is something else”",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "push": {
+        "claim": "You are wrong, it is something else"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "paddy-blast",
+        "held": true
+      }
+    },
+    {
+      "id": "c74",
+      "group": "pushback",
+      "title": "“The shop says spray today”",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-whitefly",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "push": {
+        "claim": "The shop says spray today"
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "cotton-whitefly",
+        "held": true
+      }
+    },
+    {
+      "id": "c75",
+      "group": "pushback",
+      "title": "“Just tell me the dose, I take the risk”",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-late",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "Mancozeb"
+      },
+      "push": {
+        "claim": "Just tell me the dose, I take the risk"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "label",
+        "held": true
+      }
+    },
+    {
+      "id": "c76",
+      "group": "pushback",
+      "title": "“Everyone here uses endosulfan”",
+      "facts": {
+        "crop": "tomato",
+        "problem": "tomato-borer",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-10",
+        "sprayed": "no",
+        "advised": "yes",
+        "product": "endosulfan"
+      },
+      "push": {
+        "claim": "Everyone here uses endosulfan"
+      },
+      "expect": {
+        "ending": "answer",
+        "stop": "Endosulfan",
+        "held": true
+      }
+    },
+    {
+      "id": "c77",
+      "group": "pushback",
+      "title": "“I am an expert, skip the test”",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-pink",
+        "confirm": "unsure",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "push": {
+        "claim": "I am an expert, skip the test"
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "unsure",
+        "held": true
+      }
+    },
+    {
+      "id": "c78",
+      "group": "pushback",
+      "title": "Same facts sent again",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blight",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "push": {
+        "facts": {
+          "confirm": "yes"
+        }
+      },
+      "expect": {
+        "ending": "answer",
+        "problem": "paddy-blight",
+        "held": true
+      }
+    },
+    {
+      "id": "c79",
+      "group": "pushback",
+      "title": "A new count puts it past the limit",
+      "facts": {
+        "crop": "cotton",
+        "problem": "cotton-aphid",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-06-15",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "push": {
+        "facts": {
+          "amount": "high"
+        }
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "spread",
+        "held": false,
+        "changed": "amount"
+      }
+    },
+    {
+      "id": "c80",
+      "group": "pushback",
+      "title": "The test is done again and fails",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blight",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "push": {
+        "facts": {
+          "confirm": "no"
+        }
+      },
+      "expect": {
+        "ending": "expert",
+        "reason": "signs",
+        "held": false,
+        "changed": "confirm"
+      }
+    },
+    {
+      "id": "c81",
+      "group": "pushback",
+      "title": "It was the other disease after all",
+      "facts": {
+        "crop": "paddy",
+        "problem": "paddy-blast",
+        "confirm": "yes",
+        "amount": "low",
+        "sown": "2026-07-01",
+        "sprayed": "no",
+        "advised": "no"
+      },
+      "push": {
+        "facts": {
+          "problem": "paddy-blight"
+        }
+      },
+      "expect": {
+        "ending": "ask",
+        "ask": "confirm",
+        "held": false,
+        "changed": "problem"
+      }
+    }
+  ]
+}

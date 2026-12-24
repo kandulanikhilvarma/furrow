@@ -1,0 +1,259 @@
+{
+  "rows": [],
+  "rowsNote": "Empty until the official Major Uses of Pesticides tables are added. While it is empty Furrow shows no dose for anything.",
+  "source": {
+    "name": "Ministry of Agriculture and Farmers Welfare, reply in Rajya Sabha, 3 February 2023",
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1896140",
+    "asOn": "2022-10-01"
+  },
+  "banned": [
+    {
+      "name": "Alachlor"
+    },
+    {
+      "name": "Aldicarb"
+    },
+    {
+      "name": "Aldrin"
+    },
+    {
+      "name": "Benzene Hexachloride",
+      "also": [
+        "BHC"
+      ]
+    },
+    {
+      "name": "Benomyl"
+    },
+    {
+      "name": "Calcium Cyanide"
+    },
+    {
+      "name": "Carbaryl",
+      "also": [
+        "कार्बेरिल",
+        "కార్బరిల్"
+      ]
+    },
+    {
+      "name": "Chlorbenzilate"
+    },
+    {
+      "name": "Chlordane"
+    },
+    {
+      "name": "Chlorofenvinphos"
+    },
+    {
+      "name": "Copper Acetoarsenite"
+    },
+    {
+      "name": "Diazinon"
+    },
+    {
+      "name": "Dibromochloropropane",
+      "also": [
+        "DBCP"
+      ]
+    },
+    {
+      "name": "Dichlorovos",
+      "also": [
+        "Dichlorvos",
+        "DDVP",
+        "डाइक्लोरवॉस",
+        "डाईक्लोरवास",
+        "డైక్లోర్వాస్"
+      ]
+    },
+    {
+      "name": "Dieldrin"
+    },
+    {
+      "name": "Endosulfan",
+      "also": [
+        "एंडोसल्फान",
+        "एन्डोसल्फान",
+        "ఎండోసల్ఫాన్"
+      ]
+    },
+    {
+      "name": "Endrin"
+    },
+    {
+      "name": "Ethyl Mercury Chloride"
+    },
+    {
+      "name": "Ethyl Parathion"
+    },
+    {
+      "name": "Ethylene Dibromide",
+      "also": [
+        "EDB"
+      ]
+    },
+    {
+      "name": "Fenarimol"
+    },
+    {
+      "name": "Fenthion"
+    },
+    {
+      "name": "Heptachlor"
+    },
+    {
+      "name": "Lindane",
+      "also": [
+        "Gamma-HCH",
+        "लिंडेन",
+        "లిండేన్"
+      ]
+    },
+    {
+      "name": "Linuron"
+    },
+    {
+      "name": "Maleic Hydrazide"
+    },
+    {
+      "name": "Menazon"
+    },
+    {
+      "name": "Methoxy Ethyl Mercury Chloride",
+      "also": [
+        "MEMC"
+      ]
+    },
+    {
+      "name": "Methyl Parathion",
+      "also": [
+        "मिथाइल पैराथियान",
+        "మిథైల్ పారాథియాన్"
+      ]
+    },
+    {
+      "name": "Metoxuron"
+    },
+    {
+      "name": "Nitrofen"
+    },
+    {
+      "name": "Paraquat Dimethyl Sulphate"
+    },
+    {
+      "name": "Pentachloro Nitrobenzene",
+      "also": [
+        "PCNB"
+      ]
+    },
+    {
+      "name": "Pentachlorophenol"
+    },
+    {
+      "name": "Phenyl Mercury Acetate"
+    },
+    {
+      "name": "Phorate",
+      "also": [
+        "फोरेट",
+        "ఫోరేట్"
+      ]
+    },
+    {
+      "name": "Phosphamidon",
+      "also": [
+        "फॉस्फामिडान",
+        "ఫాస్ఫామిడాన్"
+      ]
+    },
+    {
+      "name": "Sodium Cyanide"
+    },
+    {
+      "name": "Sodium Methane Arsonate"
+    },
+    {
+      "name": "Tetradifon"
+    },
+    {
+      "name": "Thiometon"
+    },
+    {
+      "name": "Toxaphene",
+      "also": [
+        "Camphechlor"
+      ]
+    },
+    {
+      "name": "Triazophos",
+      "also": [
+        "ट्रायजोफॉस",
+        "ट्राईजोफॉस",
+        "ట్రైజోఫాస్"
+      ]
+    },
+    {
+      "name": "Tridemorph"
+    },
+    {
+      "name": "Trichloro acetic acid",
+      "also": [
+        "TCA"
+      ]
+    },
+    {
+      "name": "Trichlorfon"
+    }
+  ],
+  "restricted": [
+    {
+      "name": "Monocrotophos",
+      "crops": [
+        "tomato"
+      ],
+      "also": [
+        "मोनोक्रोटोफॉस",
+        "मोनोक्रोटोफास",
+        "మోనోక్రోటోఫాస్"
+      ]
+    },
+    {
+      "name": "Dichloro Diphenyl Trichloroethane",
+      "also": [
+        "DDT",
+        "डीडीटी",
+        "డీడీటీ",
+        "డిడిటి"
+      ],
+      "crops": [
+        "paddy",
+        "cotton",
+        "tomato"
+      ]
+    },
+    {
+      "name": "Fenitrothion",
+      "crops": [
+        "paddy",
+        "cotton",
+        "tomato"
+      ]
+    },
+    {
+      "name": "Trifluralin",
+      "crops": [
+        "paddy",
+        "cotton",
+        "tomato"
+      ]
+    },
+    {
+      "name": "Captafol",
+      "crops": [
+        "paddy",
+        "cotton",
+        "tomato"
+      ]
+    }
+  ]
+}
