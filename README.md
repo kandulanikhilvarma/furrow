@@ -38,7 +38,7 @@ npm run build   # writes the site to dist/
 | `site/js/fieldbook.mjs` | The record of each field, kept in the browser |
 | `src/ai.mjs`, `api/ask.mjs` | The optional AI |
 | `art/` | Blender model of the farm, and the films |
-| `docs/` | [Research](docs/research.md), [design](docs/design.md), [film scripts](docs/film-script.md) |
+| `docs/` | [Research](docs/research.md), [design](docs/design.md), [film scripts](docs/film-script.md), [how to make films like these for any product](docs/film-guide.md) |
 
 ## Add a dose
 
@@ -57,6 +57,8 @@ Never put the key in a file here.
 ## Make the films again
 
 Needs Chrome, ffmpeg and `playwright-core`, with the preview running on port 4180. See the top of `art/film/make.mjs`. The words live in `art/film/films.mjs`.
+
+The music and button sounds are made by `art/film/sound.mjs`, so there is no recording to license. To change only the sound, run `node art/film/sound.mjs main` (or `tall`, `walkthrough`).
 
 ## Before you charge for it
 

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import test from 'node:test';
-import { films } from '../art/film/films.mjs';
+import { films, length } from '../art/film/films.mjs';
 import { script } from '../art/film/script.mjs';
 import { drawn } from '../site/js/pictures.mjs';
 import en from '../src/en.mjs';
@@ -72,6 +72,15 @@ test('films do not play by themselves, and their words are on the page', () => {
     assert.match(film, /<video controls playsinline preload="none"/);
     assert.doesNotMatch(film, /autoplay/);
     assert.equal(film.match(/<li>/g).length, films[name].parts.flat().length, file);
+  }
+});
+
+test('every film has a sound track, and its button sounds fall inside it', () => {
+  const cues = JSON.parse(readFileSync('art/film/cues.json', 'utf8'));
+  for (const [name, film] of Object.entries(films)) {
+    assert.ok(readFileSync(film.file).includes('soun'), `${film.file} is silent: run node art/film/sound.mjs ${name}`);
+    const at = cues[name].map((c) => c.at);
+    assert.ok(at.length && at.every((t, i) => t > (at[i - 1] ?? 0) && t < length(film)), name);
   }
 });
 

@@ -1,11 +1,11 @@
 # Film scripts
 
-The films have no sound. Every word below is already on screen, so a voice-over is optional.
+The films have music but no speech. Every word below is already on screen, so a voice-over is optional.
 
-To add one, record each line inside its time, save it as `voice.wav`, then join it to the film:
+To add one, record each line inside its time, save it as `voice.wav`, then join it to the film. This turns the music down to a third and puts your voice on top:
 
 ```
-ffmpeg -i site/film/main.mp4 -i voice.wav -c:v copy -c:a aac -shortest main-voice.mp4
+ffmpeg -i site/film/main.mp4 -i voice.wav -filter_complex "[0:a]volume=0.33[music];[music][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.7:level=false[out]" -map 0:v -map "[out]" -c:v copy -c:a aac main-voice.mp4
 ```
 
 This file is made from `art/film/films.mjs`. Change the words there, then run `node art/film/script.mjs`.

@@ -182,7 +182,7 @@ export function about(t, { labels, ai, cases }) {
 <p>Fixed rules decide, in the browser. The same facts always give the same result. ${ai ? 'AI can read your message or photo into facts, and you check them. It can also reword steps the rules already chose. It never chooses the answer, a product or a dose.' : 'AI is switched off on this site, so nothing in an answer is made up on the spot.'}</p>
 <p>The answer needs the crop, the problem, a hand test, the amount, the sowing day, recent sprays, and any product someone told you to use. If one is missing, Furrow asks for it.</p>
 <h2 class="big" id="walkthrough">See every step</h2>
-<p>Three minutes in the real app: one full answer, a wrong push, a banned product, and what happens when Furrow does not know. There is no sound.</p>
+<p>Three minutes in the real app: one full answer, a wrong push, a banned product, and what happens when Furrow does not know. There is music but no speech.</p>
 ${video('walkthrough', cases.length, t.home.film[3])}
 <h2 class="big">What it cannot do yet</h2>
 <ul class="limits">${t.home.limits[1].map((x) => `<li>${esc(x)}</li>`).join('')}<li>The list of banned products is dated 1 October 2022 (${labels.banned.length} products). Products banned after that are not caught.</li><li>The day to look again, 7 days or 3 days, is our own choice. It does not come from a source.</li></ul>

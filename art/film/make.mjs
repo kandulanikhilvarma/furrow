@@ -1,21 +1,23 @@
 // Draws the films:  node scripts/build.mjs && PORT=4180 node scripts/serve.mjs   then   PLAYWRIGHT=<folder of playwright-core> node art/film/make.mjs main
 // The home page scene and the agent page run in frames on a stage page, on a clock this script moves, so every frame is exact.
 // Add --stills to save one picture per shot and no film, or --parts=0,2 to draw only some parts again (--parts=none only joins them). Needs Chrome and ffmpeg.
+// It also writes when each button is pressed to art/film/cues.json; --cues does only that. The last step adds the sound; to change only the sound, run sound.mjs by itself.
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fillIn, films, length } from './films.mjs';
+import { addSound } from './sound.mjs';
 import cases from '../../content/cases.json' with { type: 'json' };
 
 const FPS = 30, SITE = process.env.SITE ?? 'http://127.0.0.1:4180', FADE = 0.35, AT_ONCE = 3;
-const name = process.argv[2], stills = process.argv.includes('--stills'), film = films[name];
+const name = process.argv[2], stills = process.argv.includes('--stills'), cuesOnly = process.argv.includes('--cues'), film = films[name];
 const only = process.argv.find((a) => a.startsWith('--parts='))?.slice(8).split(',').map(Number);
 if (!film) throw new Error(`Which film? ${Object.keys(films).join(', ')}`);
 const { chromium } = createRequire(`${process.env.PLAYWRIGHT}/`)('playwright-core');
 const [W, H] = film.size, tall = H > W, tmp = `art/film/.tmp/${name}`;
 const total = cases.length ?? cases.cases.length;
-if (!only) rmSync(tmp, { recursive: true, force: true });
+if (!only && !cuesOnly) rmSync(tmp, { recursive: true, force: true });
 mkdirSync(tmp, { recursive: true });
 
 const phone = tall ? { x: 32, y: 296, w: 476, h: 632, zoom: 476 / 375 } : { x: 730, y: 50, w: 465, h: 620, zoom: 465 / 375 };
@@ -58,9 +60,10 @@ async function part(shots, index, browser) {
   await scene.evaluate(() => { for (let i = 0; i < 4; i++) __tick(16); });
   await plain();
 
-  const encode = !stills && spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', String(FPS), '-i', '-', '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
+  const encode = !stills && !cuesOnly && spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', String(FPS), '-i', '-', '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '22', '-g', '90', '-threads', '4', `${tmp}/${index}.mp4`], { stdio: ['pipe', 'inherit', 'inherit'] });
-  let shown = '', picture = null, drawn = 0;
+  let shown = '', picture = null, drawn = 0, frames = 0;
+  const presses = [], partStart = film.parts.slice(0, index).flat().reduce((sum, s) => sum + s.secs, 0);
 
   // --- the app: each step knows how long it takes and what it does on the way
   const top = () => app.evaluate(() => scrollY), scroll = (y) => app.evaluate((v) => scrollTo(0, v), y);
@@ -93,6 +96,7 @@ async function part(shots, index, browser) {
       const at = await el.evaluate((e) => { const b = (e.closest('button') ?? e).getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; });
       const dot = (o) => ({ tap: [at[0] * phone.zoom, at[1] * phone.zoom, o] });
       for (const t of spread(0.25)) yield dot(t);
+      presses.push({ at: Number((partStart + frames / FPS).toFixed(3)), kind: step[0] === 'fill' ? 'type' : 'tap' });
       await press(step);
       for (const t of spread(0.2)) yield dot(1 - t);
     }
@@ -110,6 +114,7 @@ async function part(shots, index, browser) {
       document.querySelector('#scene').style.visibility = inApp ? 'hidden' : ''; document.querySelector('#hold').style.visibility = inApp ? '' : 'hidden';
     }, { head, text: fillIn(text, total), from, count: shot.count, big: shot.big, inApp });
     const steps = inApp ? act(shot.act) : null, before = shots[n - 1], after = shots[n + 1];
+    if (cuesOnly && shot.view) { frames += count; continue; }
     if (shot.view && (first || !before?.view)) await place(shot.view[0], 60);
     first = false;
     for (let i = 0; i < count; i++) {
@@ -120,6 +125,8 @@ async function part(shots, index, browser) {
       let state = {};
       if (shot.view) await place(shot.view[0] + (shot.view[1] - shot.view[0]) * ease(Math.min(1, t / (shot.secs * 0.85))), 2);
       else { const next = await steps.next(); state = next.value ?? {}; if (i === count - 1 && !next.done && !(await steps.next()).done) console.warn(`${name} part ${index}: "${head}" is too short for its steps`); }
+      frames++;
+      if (cuesOnly) continue;
       if (stills && i !== Math.round(count * 0.8)) continue;
       const still = await page.evaluate(({ show, all, tap }) => {
         document.querySelector('#say').style.opacity = show;
@@ -135,6 +142,7 @@ async function part(shots, index, browser) {
   }
   if (encode) { encode.stdin.end(); const [code] = await once(encode, 'close'); if (code) throw new Error(`ffmpeg ended with ${code}`); }
   await ctx.close();
+  cues[index] = presses;
   return drawn;
 
   /** Puts the camera at a stop on the home page (0 is the opening, 2 to 7 the checks, 8 the whole farm). */
@@ -149,10 +157,14 @@ async function part(shots, index, browser) {
   }
 }
 
-const began = Date.now(), jobs = film.parts.map((shots, i) => [shots, i]).filter(([, i]) => !only || only.includes(i)), browser = await chromium.launch({ channel: 'chrome', headless: true, args: ['--enable-gpu', '--use-angle=d3d11', '--ignore-gpu-blocklist'] });
+const cues = [], began = Date.now(), jobs = film.parts.map((shots, i) => [shots, i]).filter(([, i]) => !only || only.includes(i)), browser = await chromium.launch({ channel: 'chrome', headless: true, args: ['--enable-gpu', '--use-angle=d3d11', '--ignore-gpu-blocklist'] });
 await Promise.all(Array.from({ length: AT_ONCE }, async () => { for (let job; (job = jobs.shift());) console.log(`part ${job[1]}: ${await part(...job, browser)} pictures drawn`); }));
 await browser.close();
-if (!stills) {
+if (!only) {
+  const file = 'art/film/cues.json', all = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
+  writeFileSync(file, `${JSON.stringify({ ...all, [name]: cues.flat() }, null, 1)}\n`);
+}
+if (!stills && !cuesOnly) {
   writeFileSync(`${tmp}/list.txt`, film.parts.map((_, i) => `file '${i}.mp4'`).join('\n'));
   mkdirSync(film.file.replace(/\/[^/]+$/, ''), { recursive: true });
   const ffmpeg = async (...args) => { const [code] = await once(spawn('ffmpeg', ['-y', '-loglevel', 'error', ...args], { stdio: 'inherit' }), 'close'); if (code) throw new Error(`ffmpeg ended with ${code}`); };
@@ -160,5 +172,7 @@ if (!stills) {
   const site = film.file.startsWith('site/');
   await ffmpeg('-f', 'concat', '-i', `${tmp}/list.txt`, ...(site ? ['-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '29'] : ['-c', 'copy']), '-movflags', '+faststart', film.file);
   if (site) await ffmpeg('-ss', '3', '-i', film.file, '-frames:v', '1', '-vf', 'scale=1280:-2', '-q:v', '5', film.file.replace('.mp4', '.jpg'));
+  const { lufs, peak } = addSound(name);
+  console.log(`sound: ${lufs} LUFS, peak ${peak} dB`);
 }
 console.log(`${name}: ${length(film)} s of film in ${Math.round((Date.now() - began) / 1000)} s`);
