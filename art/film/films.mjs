@@ -1,59 +1,63 @@
-// What each film shows and says. The renderer (make.mjs), docs/film-script.md and the text version on the site all read this file.
+// What each film shows and says. The renderers (launch.mjs and make.mjs), docs/film-script.md and the text version on the site all read this file.
 //
-// A film is a list of parts. Each part is drawn on its own, so parts run at the same time.
-// A shot: secs, say [heading, text, source], and either view [from, to] (camera stops on the home page) or act (steps in the real app).
-// Steps: tap 'button words', fill [box number, text], show 'words' (scroll to them), choose number, down pixels, wait seconds. 'before' steps run before the first frame.
+// There are two kinds of film. A launch film (launch: true) is fast and cut to a beat; launch.mjs draws it. The walkthrough is slow and complete; make.mjs draws it.
+// A film is a list of parts, and a part is a list of shots. Every shot has secs and say [heading, text, source].
+//
+// Launch shots: scene (a camera move on the farm, see SCENES in stage.mjs), app (steps in the real app, below), or both.
+//   app: { page, before: [steps], do: [[second, step...]], cam: [[second, what to look at, zoom, tilt]] }. The camera finds the words you name and moves to them.
+//   steps: 'tap' words, 'choose' number, 'fill' box number, text; 'type' box number, text, seconds. A cam target is words, a page height in pixels, or a CSS selector starting with a dot.
+//   look: how the words are set (hook, title, number, stop; left out: beside the app). hit: a low thud on the cut. rise: a sound that climbs to the next cut.
+// Walkthrough shots: either view [from, to] (camera stops on the home page) or act (steps in the real app).
+//   Steps: tap 'button words', fill [box number, text], show 'words' (scroll to them), choose number, down pixels, wait seconds. 'before' steps run before the first frame.
 // sound: the music for the shot (see MOODS in sound.mjs). Left out, it follows from the kind of shot. noise: 'rain' adds rain.
 
 const day = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
 const CHECKS = [
-  ['Your field', 'The crop, how old it is, and what was sprayed.'],
-  ['The signs', 'One test you do by hand, to rule out a look-alike.'],
-  ['The rain', 'The forecast for your village for the next 24 hours.', 'rain'],
-  ['The label', 'No dose without an official label for that crop and that problem.'],
-  ['The cost', 'What treatment costs against what the lost crop would sell for.'],
-  ['The source', 'Links to the pages the advice is based on.'],
+  ['Your field', 'The crop, its age, the last spray.'],
+  ['The signs', 'One test you do by hand.'],
+  ['The rain', 'The next 24 hours in your village.', 'rain'],
+  ['The label', 'No official label, no dose.'],
+  ['The cost', 'Treatment against the crop you may lose.'],
+  ['The source', 'A link to where it comes from.'],
 ];
-const walk = (secs) => CHECKS.map(([a, b, noise], i) => ({ secs, noise, view: [2 + Math.max(0, i - 1), 2 + i], count: `Check ${i + 1} of 6`, say: [a, b] }));
 const open = (secs) => ({ secs, view: [0, 0.05], big: true, say: ['Furrow', 'Farm advice that checks before it speaks.'] });
 const close = (secs) => ({ secs, view: [8, 8], big: true, say: ['Furrow', 'Free, no account. For paddy, cotton and tomato, in English, Hindi and Telugu.', 'No agronomist has reviewed the advice yet. It shows no spray doses.'] });
 const blast = ['Paddy', 'Leaf blast'];
 const ASK = [['tap', blast[0]], ['tap', blast[1]], ['tap', 'Yes'], ['choose', 0], ['fill', [0, day(45)]], ['tap', 'Continue'], ['tap', 'No']]; // everything up to 'told to spray?'
 
-export const films = {
-  main: { size: [1280, 720], scale: 1.5, file: 'site/film/main.mp4', name: 'Furrow in 90 seconds', parts: [
-    [
-      open(5),
-      { secs: 8, view: [0.05, 1], say: ['Every field has a history. Most tools forget it.', 'Researchers reviewed 181 AI systems for farming. They found memory reported in 6% of them.', 'Meghraoui and others, 2026'] },
-      { secs: 7.5, sound: 'doubt', view: [1, 1.12], say: ['Push back, and AI models give in.', 'Researchers gave 12 AI models wrong farming claims. On average the models gave in five times as often.', 'SycoFarm, 2026'] },
-      { secs: 3.5, sound: 'build', view: [1.12, 2], say: ['Furrow makes six checks first.', 'If one fails, the answer stops there.'] },
-    ],
-    walk(3),
-    [
-      { secs: 5, say: ['Tap a picture.', 'No typing needed. It can read the page aloud.'], act: [['wait', 1.2], ['tap', blast[0]], ['wait', 0.8], ['tap', blast[1]]] },
-      { secs: 4.5, say: ['One test by hand.', 'It rules out a look-alike before any advice.'], act: [['wait', 2.4], ['tap', 'Yes']] },
-      { secs: 7, say: ['One question at a time.', 'It asks for a missing fact. It does not guess.'], act: [['wait', 0.6], ['choose', 0], ['fill', [0, day(45)]], ['tap', 'Continue'], ['wait', 0.3], ['tap', 'No'], ['wait', 0.3], ['tap', 'No']] },
-      { secs: 7, say: ['A checked answer.', 'What to do now, what to avoid, and every check it made.'], act: [['wait', 2.4], ['show', 'What Furrow checked'], ['wait', 1.6]] },
-      { secs: 7.5, sound: 'firm', say: ['It holds firm.', 'Without a new fact about the field, the answer stays the same.'], act: [['tap', 'This does not look right'], ['wait', 1], ['tap', 'Nothing changed'], ['wait', 3]] },
-    ],
-    [
-      { secs: 7, sound: 'hush', say: ['“I don’t know” is an answer too.', 'It writes a short note you can show to an expert.'], act: [['tap', 'Another crop'], ['wait', 2], ['show', 'Note for the expert'], ['wait', 1.5]] },
-      { secs: 6, view: [7, 8], say: ['One field, one season, one record.', 'The field book stays on the phone. Furrow picks a day to look again, then asks if it worked.'] },
-      close(6),
-    ],
-  ] },
+// The launch films share these shots. Every length is a whole number of beats (half a second), so every cut lands on one.
+const READY = [['tap', 'Paddy'], ['tap', 'Leaf blast'], ['tap', 'Yes'], ['choose', 0], ['fill', 0, day(45)], ['tap', 'Continue'], ['tap', 'No']]; // as ASK, for launch.mjs
+const PUSH = ['tap', 'This does not look right'], SAME = ['tap', 'Nothing changed'];
+const shot = {
+  wrong: { secs: 2, look: 'hook', scene: 'night', sound: 'dark', say: ['Tell an AI it is wrong.', ''] },
+  gives: { secs: 2, look: 'hook', scene: 'night', sound: 'dark', hit: true, droop: 'gives in.', say: ['Too often, it gives in.', ''] },
+  five: { secs: 3.5, look: 'number', scene: 'night', sound: 'dark', rise: true, say: ['5×', 'Pushed with false farming claims, 12 AI models gave in five times as often, on average.', 'SycoFarm study, 2026'] },
+  dawn: { secs: 3.5, look: 'title', scene: 'dawn', sound: 'dawn', hit: true, say: ['Furrow', 'Farm advice that checks before it speaks.'] },
+  tap: { secs: 3, scene: 'field', say: ['Tap what you see.', 'Pictures first. No account.'], app: { rise: true, do: [[1, 'tap', 'Paddy'], [2.25, 'tap', 'Leaf blast']], cam: [[0, 'Paddy', 1.05, 1], [1.2, 'Leaf blast', 1.5, 0.4], [2.35, 'Do this test', 1.4, 0.2, 0.6]] } },
+  asks: { secs: 3.5, scene: 'field', say: ['It asks. It does not guess.', 'One question at a time.'], app: { before: [['tap', 'Paddy'], ['tap', 'Leaf blast']], do: [[0.75, 'tap', 'Yes'], [1.5, 'choose', 0], [1.65, 'fill', 0, day(45)], [2.25, 'tap', 'Continue'], [2.75, 'tap', 'No'], [3.49, 'tap', 'No']], cam: [[0, 'Do this test', 1.35, 0.5], [0.1, 'Yes', 1.55, 0.3, 0.55], [0.76, 'On a few plants', 1.5, -0.3, 0.3], [1.51, 'When did you sow', 1.55, 0.3, 0.4], [2.26, 'Yes', 1.5, -0.3, 0.4]] } },
+  answer: { secs: 3, scene: 'field', say: ['Then it answers.', 'What to do, what to avoid, and which checks it made.'], app: { before: [...READY, ['tap', 'No']], cam: [[0, 'Leaf blast: a checked answer', 1.3, 0.6], [0.1, 'Do this now', 1.5, 0.3], [1.75, 'What Furrow checked', 1.5, -0.3]] } },
+  push: { secs: 3, scene: 'field', sound: 'firm', say: ['Now tell it it is wrong.', ''], app: { before: [...READY, ['tap', 'No']], do: [[1, ...PUSH], [2.99, ...SAME]], cam: [[0, 'This does not look right', 1.4, 0.5], [0.1, 'This does not look right', 1.6, 0.2], [1.2, 'Nothing changed', 1.6, 0.2]] } },
+  firm: { secs: 3.5, scene: 'field', sound: 'firm', hit: true, say: ['It holds its ground.', 'No new fact about the field, no new answer.'], app: { before: [...READY, ['tap', 'No'], PUSH, SAME], cam: [[0, 'The answer stays the same', 1.4, 0.5], [0.1, 'The answer stays the same', 1.75, 0]] } },
+  shop: { secs: 3.5, scene: 'field', sound: 'cut', say: ['The shop says: spray Endosulfan.', ''], app: { before: [...READY, ['tap', 'Yes']], do: [[0.5, 'type', 0, 'Endosulfan 35 EC', 1.2], [2, 'tap', 'Continue']], cam: [[0, 'What is the product called', 1.35, 0.5], [0.1, 'What is the product called', 1.6, 0.1], [2.05, 'Do not use Endosulfan', 1.75, 0]] } },
+  banned: { secs: 2, look: 'stop', scene: 'none', sound: 'quiet', hit: true, say: ['Banned. So it stops.', 'On India’s list of banned pesticides.', 'List of 1 October 2022'] },
+  unsure: { secs: 3.5, scene: 'field', sound: 'hush', say: ['When it does not know, it says so.', 'And it writes a note for an expert.'], app: { do: [[0.75, 'tap', 'Another crop']], cam: [[0, 'Another crop', 1.4, 0.5], [0.95, 'I don’t know', 1.55, 0.2], [2.25, 'Note for the expert', 1.55, -0.2]] } },
+  book: { secs: 2.5, scene: 'chart', sound: 'build', say: ['It remembers the field.', 'Every check, spray and result, kept on the phone.'] },
+  langs: { secs: 2, scene: 'field', say: ['Three languages.', 'English, Hindi and Telugu.'], app: { three: ['/agent', '/hi/agent', '/te/agent'] } },
+  proof: { secs: 2.5, scene: 'field', rise: true, say: ['Every test is public.', 'More than 80 written cases, run on the real rules.'], app: { page: '/proof', cam: [[0, 190, 1.3, 0.6], [0.4, 2300, 1.4, 0.2, 2.1]] } },
+  many: { secs: 3.5, look: 'number', scene: 'many', sound: 'wide', hit: true, say: ['146 million', 'farm holdings in India. About 86% are smaller than two hectares.', 'Agriculture Census 2015-16'] },
+  close: { secs: 4.5, look: 'title', scene: 'one', sound: 'close', hit: true, end: true, say: ['Furrow', 'Try it on one field. Free, no account.', 'furrow-ruddy.vercel.app', 'Paddy, cotton and tomato. No agronomist has reviewed the advice yet.'] },
+};
+const checks = CHECKS.map(([head, text, noise], i) => ({ secs: 1.5, scene: `check ${i}`, noise, count: `Check ${i + 1} of 6`, sound: 'check', say: [head, text] }));
+const minute = () => {
+  const { wrong, gives, five, dawn, tap, asks, answer, push, firm, shop, banned, unsure, book, langs, proof, many, close } = shot;
+  return [[wrong, gives, five], [dawn, tap, asks], checks, [answer, push, firm, shop, banned, unsure], [book, langs, proof, many, close]];
+};
 
-  tall: { size: [540, 960], scale: 2, file: 'art/film/furrow-30s-tall.mp4', name: 'Furrow in 30 seconds, for phones', parts: [
-    [
-      open(3.5),
-      { secs: 5, view: [0.05, 1], say: ['Every field has a history.', 'Most farm tools forget it. Furrow keeps it on your phone.'] },
-      { secs: 3, sound: 'build', view: [2, 3], say: ['Six checks come first.', 'If one fails, the answer stops there.'] },
-    ],
-    [
-      { secs: 7.5, say: ['It asks. It does not guess.', 'Pictures first, one question at a time.'], act: [['wait', 0.3], ['tap', blast[0]], ['tap', blast[1]], ['wait', 0.6], ['tap', 'Yes'], ['choose', 0], ['fill', [0, day(45)]], ['tap', 'Continue'], ['tap', 'No'], ['tap', 'No']] },
-      { secs: 6.5, sound: 'firm', say: ['Push back, and it holds firm.', 'Only a new fact about the field changes the answer.'], act: [['wait', 0.9], ['tap', 'This does not look right'], ['wait', 0.4], ['tap', 'Nothing changed'], ['wait', 2]] },
-    ],
-    [close(5)],
+export const films = {
+  main: { launch: true, beat: 0.5, size: [1280, 720], scale: 1.5, file: 'site/film/main.mp4', name: 'Furrow in one minute', parts: minute() },
+  linkedin: { launch: true, beat: 0.5, size: [540, 675], scale: 2, file: 'art/film/furrow-linkedin.mp4', name: 'Furrow in one minute, for LinkedIn', parts: minute() },
+  tall: { launch: true, beat: 0.5, size: [540, 960], scale: 2, file: 'art/film/furrow-30s-tall.mp4', name: 'Furrow in 30 seconds, for phones', parts: [
+    [shot.wrong, shot.gives, shot.five, shot.dawn], [shot.asks, shot.push, shot.firm, shot.shop, shot.banned], [{ ...shot.close, secs: 3.5 }],
   ] },
 
   walkthrough: { size: [1280, 720], scale: 1.5, file: 'site/film/walkthrough.mp4', name: 'How Furrow works, step by step', parts: [

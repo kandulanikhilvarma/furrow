@@ -19,7 +19,7 @@ export default {
     firm: ['Say it is wrong, and it asks what changed.', 'The answer moves only when a fact about the field moves.', 'Researchers pushed back on 12 AI models with wrong farming claims. On average the models gave in five times as often. With Furrow, “the shop says spray” changes nothing. A new count of insects does, and it tells you so.'],
     book: ['One field, one season, one record.', 'Furrow picks a day to look again, then asks if it worked.', 'Digital Green reports that about 7 in 10 people who ask its farm chatbot never come back on another day. The field book is there so the second visit starts where the first one ended.'],
     proof: ['Tested where you can see it.', '{n} written cases: missing facts, banned products, wrong crops, rain on the way, and people who insist.', 'The results page is made by running the real rules. A case that fails is shown as failed.', 'See all {n} results'],
-    film: ['See it work in 90 seconds.', 'The film shows the real app. It has music but no speech; everything is written on screen.', 'Watch the three-minute walkthrough', 'Read the film as text'],
+    film: ['See it work in one minute.', 'The film shows the real app. It has music but no speech; everything is written on screen.', 'Watch the three-minute walkthrough', 'Read the film as text'],
     limits: ['What it cannot do yet.', [
       'It shows no spray doses. The official label tables are not in yet, so those questions go to an expert.',
       'No agronomist has reviewed the advice.',

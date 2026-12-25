@@ -53,10 +53,10 @@ ${script ?? ''}<script type="module" src="/js/offline.mjs"></script>
 const CHECKS = ['field', 'signs', 'weather', 'label', 'cost', 'source'];
 const EVENTS = { 1: 'sown', 38: 'rain', 52: 'spray', 71: 'now' };
 
-/** A film with its words as text. The films themselves are made by art/film/make.mjs. */
+/** A film with its words as text. The films themselves are made by the scripts in art/film. */
 const video = (name, n, label) => `<figure class="film">
 <video controls playsinline preload="none" width="1920" height="1080" poster="/film/${name}.jpg" src="/film/${name}.mp4" aria-label="${esc(films[name].name)}"></video>
-<figcaption><details><summary>${esc(label)}</summary><ol lang="en">${films[name].parts.flat().map(({ say: [head, text, from] }) => `<li><b>${esc(head)}</b> ${esc(fill(text, { n }))}${from ? ` <span class="small">(${esc(from)})</span>` : ''}</li>`).join('')}</ol></details></figcaption>
+<figcaption><details><summary>${esc(label)}</summary><ol lang="en">${films[name].parts.flat().map(({ say: [head, text, from, limit] }) => `<li><b>${esc(head)}</b> ${esc(fill(text, { n }))}${from ? ` <span class="small">(${esc(from)})</span>` : ''}${limit ? ` ${esc(limit)}` : ''}</li>`).join('')}</ol></details></figcaption>
 </figure>`;
 
 export function home(t, base, { cases }) {
@@ -101,7 +101,7 @@ export function home(t, base, { cases }) {
 <h2>${esc(h.proof[0])}</h2>
 <div class="text"><p class="key">${esc(fill(h.proof[1], { n }))}</p><p>${esc(h.proof[2])}</p><p><a href="/proof">${esc(fill(h.proof[3], { n }))}</a></p></div>
 </section>
-<section class="part">
+<section id="film" class="part">
 <h2>${esc(h.film[0])}</h2>
 <div class="text"><p>${esc(h.film[1])}</p></div>
 ${video('main', n, h.film[3])}

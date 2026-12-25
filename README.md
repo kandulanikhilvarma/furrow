@@ -1,5 +1,9 @@
 # Furrow
 
+https://github.com/user-attachments/assets/22d7f438-af7d-4777-a8c0-3da85f48a717
+
+Furrow in one minute. It starts muted, so turn the sound on. If it does not play here, [watch it on the site](https://furrow-ruddy.vercel.app/#film).
+
 Farm advice that checks before it speaks. For small farmers in India who grow paddy, cotton or tomato, in English, Hindi and Telugu.
 
 A farmer picks a crop and a picture of the problem, does one test by hand, and answers a few short questions. Furrow then ends in one of three ways:
@@ -56,9 +60,9 @@ Never put the key in a file here.
 
 ## Make the films again
 
-Needs Chrome, ffmpeg and `playwright-core`, with the preview running on port 4180. See the top of `art/film/make.mjs`. The words live in `art/film/films.mjs`.
+Needs Chrome, ffmpeg and `playwright-core`, with the preview running on port 4180. `art/film/launch.mjs` draws the short films (`main`, `linkedin`, `tall`) and `art/film/make.mjs` draws the walkthrough; the steps are at the top of each. The words live in `art/film/films.mjs`.
 
-The music and button sounds are made by `art/film/sound.mjs`, so there is no recording to license. To change only the sound, run `node art/film/sound.mjs main` (or `tall`, `walkthrough`).
+The music and button sounds are made by `art/film/sound.mjs`, so there is no recording to license. To change only the sound, run `node art/film/sound.mjs main` (or `linkedin`, `tall`, `walkthrough`).
 
 ## Before you charge for it
 

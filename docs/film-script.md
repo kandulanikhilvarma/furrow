@@ -10,49 +10,88 @@ ffmpeg -i site/film/main.mp4 -i voice.wav -filter_complex "[0:a]volume=0.33[musi
 
 This file is made from `art/film/films.mjs`. Change the words there, then run `node art/film/script.mjs`.
 
-## Furrow in 90 seconds
+## Furrow in one minute
 
-`site/film/main.mp4`, 92 seconds, 1920 x 1080
+`site/film/main.mp4`, 60 seconds, 1920 x 1080
 
-| Time | Read aloud | Source shown |
+| Time | Read aloud | Also on screen |
 |---|---|---|
-| 0:00.0 to 0:05.0 | **Furrow** Farm advice that checks before it speaks. |  |
-| 0:05.0 to 0:13.0 | **Every field has a history. Most tools forget it.** Researchers reviewed 181 AI systems for farming. They found memory reported in 6% of them. | Meghraoui and others, 2026 |
-| 0:13.0 to 0:20.5 | **Push back, and AI models give in.** Researchers gave 12 AI models wrong farming claims. On average the models gave in five times as often. | SycoFarm, 2026 |
-| 0:20.5 to 0:24.0 | **Furrow makes six checks first.** If one fails, the answer stops there. |  |
-| 0:24.0 to 0:27.0 | **Your field** The crop, how old it is, and what was sprayed. |  |
-| 0:27.0 to 0:30.0 | **The signs** One test you do by hand, to rule out a look-alike. |  |
-| 0:30.0 to 0:33.0 | **The rain** The forecast for your village for the next 24 hours. |  |
-| 0:33.0 to 0:36.0 | **The label** No dose without an official label for that crop and that problem. |  |
-| 0:36.0 to 0:39.0 | **The cost** What treatment costs against what the lost crop would sell for. |  |
-| 0:39.0 to 0:42.0 | **The source** Links to the pages the advice is based on. |  |
-| 0:42.0 to 0:47.0 | **Tap a picture.** No typing needed. It can read the page aloud. |  |
-| 0:47.0 to 0:51.5 | **One test by hand.** It rules out a look-alike before any advice. |  |
-| 0:51.5 to 0:58.5 | **One question at a time.** It asks for a missing fact. It does not guess. |  |
-| 0:58.5 to 1:05.5 | **A checked answer.** What to do now, what to avoid, and every check it made. |  |
-| 1:05.5 to 1:13.0 | **It holds firm.** Without a new fact about the field, the answer stays the same. |  |
-| 1:13.0 to 1:20.0 | **“I don’t know” is an answer too.** It writes a short note you can show to an expert. |  |
-| 1:20.0 to 1:26.0 | **One field, one season, one record.** The field book stays on the phone. Furrow picks a day to look again, then asks if it worked. |  |
-| 1:26.0 to 1:32.0 | **Furrow** Free, no account. For paddy, cotton and tomato, in English, Hindi and Telugu. | No agronomist has reviewed the advice yet. It shows no spray doses. |
+| 0:00.0 to 0:02.0 | **Tell an AI it is wrong.**  |  |
+| 0:02.0 to 0:04.0 | **Too often, it gives in.**  |  |
+| 0:04.0 to 0:07.5 | **5×** Pushed with false farming claims, 12 AI models gave in five times as often, on average. | SycoFarm study, 2026 |
+| 0:07.5 to 0:11.0 | **Furrow** Farm advice that checks before it speaks. |  |
+| 0:11.0 to 0:14.0 | **Tap what you see.** Pictures first. No account. |  |
+| 0:14.0 to 0:17.5 | **It asks. It does not guess.** One question at a time. |  |
+| 0:17.5 to 0:19.0 | **Your field** The crop, its age, the last spray. |  |
+| 0:19.0 to 0:20.5 | **The signs** One test you do by hand. |  |
+| 0:20.5 to 0:22.0 | **The rain** The next 24 hours in your village. |  |
+| 0:22.0 to 0:23.5 | **The label** No official label, no dose. |  |
+| 0:23.5 to 0:25.0 | **The cost** Treatment against the crop you may lose. |  |
+| 0:25.0 to 0:26.5 | **The source** A link to where it comes from. |  |
+| 0:26.5 to 0:29.5 | **Then it answers.** What to do, what to avoid, and which checks it made. |  |
+| 0:29.5 to 0:32.5 | **Now tell it it is wrong.**  |  |
+| 0:32.5 to 0:36.0 | **It holds its ground.** No new fact about the field, no new answer. |  |
+| 0:36.0 to 0:39.5 | **The shop says: spray Endosulfan.**  |  |
+| 0:39.5 to 0:41.5 | **Banned. So it stops.** On India’s list of banned pesticides. | List of 1 October 2022 |
+| 0:41.5 to 0:45.0 | **When it does not know, it says so.** And it writes a note for an expert. |  |
+| 0:45.0 to 0:47.5 | **It remembers the field.** Every check, spray and result, kept on the phone. |  |
+| 0:47.5 to 0:49.5 | **Three languages.** English, Hindi and Telugu. |  |
+| 0:49.5 to 0:52.0 | **Every test is public.** More than 80 written cases, run on the real rules. |  |
+| 0:52.0 to 0:55.5 | **146 million** farm holdings in India. About 86% are smaller than two hectares. | Agriculture Census 2015-16 |
+| 0:55.5 to 1:00.0 | **Furrow** Try it on one field. Free, no account. Paddy, cotton and tomato. No agronomist has reviewed the advice yet. | furrow-ruddy.vercel.app |
+
+## Furrow in one minute, for LinkedIn
+
+`art/film/furrow-linkedin.mp4`, 60 seconds, 1080 x 1350
+
+| Time | Read aloud | Also on screen |
+|---|---|---|
+| 0:00.0 to 0:02.0 | **Tell an AI it is wrong.**  |  |
+| 0:02.0 to 0:04.0 | **Too often, it gives in.**  |  |
+| 0:04.0 to 0:07.5 | **5×** Pushed with false farming claims, 12 AI models gave in five times as often, on average. | SycoFarm study, 2026 |
+| 0:07.5 to 0:11.0 | **Furrow** Farm advice that checks before it speaks. |  |
+| 0:11.0 to 0:14.0 | **Tap what you see.** Pictures first. No account. |  |
+| 0:14.0 to 0:17.5 | **It asks. It does not guess.** One question at a time. |  |
+| 0:17.5 to 0:19.0 | **Your field** The crop, its age, the last spray. |  |
+| 0:19.0 to 0:20.5 | **The signs** One test you do by hand. |  |
+| 0:20.5 to 0:22.0 | **The rain** The next 24 hours in your village. |  |
+| 0:22.0 to 0:23.5 | **The label** No official label, no dose. |  |
+| 0:23.5 to 0:25.0 | **The cost** Treatment against the crop you may lose. |  |
+| 0:25.0 to 0:26.5 | **The source** A link to where it comes from. |  |
+| 0:26.5 to 0:29.5 | **Then it answers.** What to do, what to avoid, and which checks it made. |  |
+| 0:29.5 to 0:32.5 | **Now tell it it is wrong.**  |  |
+| 0:32.5 to 0:36.0 | **It holds its ground.** No new fact about the field, no new answer. |  |
+| 0:36.0 to 0:39.5 | **The shop says: spray Endosulfan.**  |  |
+| 0:39.5 to 0:41.5 | **Banned. So it stops.** On India’s list of banned pesticides. | List of 1 October 2022 |
+| 0:41.5 to 0:45.0 | **When it does not know, it says so.** And it writes a note for an expert. |  |
+| 0:45.0 to 0:47.5 | **It remembers the field.** Every check, spray and result, kept on the phone. |  |
+| 0:47.5 to 0:49.5 | **Three languages.** English, Hindi and Telugu. |  |
+| 0:49.5 to 0:52.0 | **Every test is public.** More than 80 written cases, run on the real rules. |  |
+| 0:52.0 to 0:55.5 | **146 million** farm holdings in India. About 86% are smaller than two hectares. | Agriculture Census 2015-16 |
+| 0:55.5 to 1:00.0 | **Furrow** Try it on one field. Free, no account. Paddy, cotton and tomato. No agronomist has reviewed the advice yet. | furrow-ruddy.vercel.app |
 
 ## Furrow in 30 seconds, for phones
 
-`art/film/furrow-30s-tall.mp4`, 31 seconds, 1080 x 1920
+`art/film/furrow-30s-tall.mp4`, 30 seconds, 1080 x 1920
 
-| Time | Read aloud | Source shown |
+| Time | Read aloud | Also on screen |
 |---|---|---|
-| 0:00.0 to 0:03.5 | **Furrow** Farm advice that checks before it speaks. |  |
-| 0:03.5 to 0:08.5 | **Every field has a history.** Most farm tools forget it. Furrow keeps it on your phone. |  |
-| 0:08.5 to 0:11.5 | **Six checks come first.** If one fails, the answer stops there. |  |
-| 0:11.5 to 0:19.0 | **It asks. It does not guess.** Pictures first, one question at a time. |  |
-| 0:19.0 to 0:25.5 | **Push back, and it holds firm.** Only a new fact about the field changes the answer. |  |
-| 0:25.5 to 0:30.5 | **Furrow** Free, no account. For paddy, cotton and tomato, in English, Hindi and Telugu. | No agronomist has reviewed the advice yet. It shows no spray doses. |
+| 0:00.0 to 0:02.0 | **Tell an AI it is wrong.**  |  |
+| 0:02.0 to 0:04.0 | **Too often, it gives in.**  |  |
+| 0:04.0 to 0:07.5 | **5×** Pushed with false farming claims, 12 AI models gave in five times as often, on average. | SycoFarm study, 2026 |
+| 0:07.5 to 0:11.0 | **Furrow** Farm advice that checks before it speaks. |  |
+| 0:11.0 to 0:14.5 | **It asks. It does not guess.** One question at a time. |  |
+| 0:14.5 to 0:17.5 | **Now tell it it is wrong.**  |  |
+| 0:17.5 to 0:21.0 | **It holds its ground.** No new fact about the field, no new answer. |  |
+| 0:21.0 to 0:24.5 | **The shop says: spray Endosulfan.**  |  |
+| 0:24.5 to 0:26.5 | **Banned. So it stops.** On India’s list of banned pesticides. | List of 1 October 2022 |
+| 0:26.5 to 0:30.0 | **Furrow** Try it on one field. Free, no account. Paddy, cotton and tomato. No agronomist has reviewed the advice yet. | furrow-ruddy.vercel.app |
 
 ## How Furrow works, step by step
 
 `site/film/walkthrough.mp4`, 180 seconds, 1920 x 1080
 
-| Time | Read aloud | Source shown |
+| Time | Read aloud | Also on screen |
 |---|---|---|
 | 0:00.0 to 0:05.0 | **Furrow** Farm advice that checks before it speaks. |  |
 | 0:05.0 to 0:13.0 | **Farm chatbots already exist.** The known weak points are unsafe doses, guessing, giving in when pushed, and no memory of the field. | Sources are on the research page |

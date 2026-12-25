@@ -1,4 +1,4 @@
-// Draws the films:  node scripts/build.mjs && PORT=4180 node scripts/serve.mjs   then   PLAYWRIGHT=<folder of playwright-core> node art/film/make.mjs main
+// Draws the walkthrough (launch.mjs draws the short films):  node scripts/build.mjs && PORT=4180 node scripts/serve.mjs   then   PLAYWRIGHT=<folder of playwright-core> node art/film/make.mjs walkthrough
 // The home page scene and the agent page run in frames on a stage page, on a clock this script moves, so every frame is exact.
 // Add --stills to save one picture per shot and no film, or --parts=0,2 to draw only some parts again (--parts=none only joins them). Needs Chrome and ffmpeg.
 // It also writes when each button is pressed to art/film/cues.json; --cues does only that. The last step adds the sound; to change only the sound, run sound.mjs by itself.
@@ -13,7 +13,7 @@ import cases from '../../content/cases.json' with { type: 'json' };
 const FPS = 30, SITE = process.env.SITE ?? 'http://127.0.0.1:4180', FADE = 0.35, AT_ONCE = 3;
 const name = process.argv[2], stills = process.argv.includes('--stills'), cuesOnly = process.argv.includes('--cues'), film = films[name];
 const only = process.argv.find((a) => a.startsWith('--parts='))?.slice(8).split(',').map(Number);
-if (!film) throw new Error(`Which film? ${Object.keys(films).join(', ')}`);
+if (!film || film.launch) throw new Error(`Which film? ${Object.keys(films).filter((k) => !films[k].launch).join(', ')}. The short films are drawn by launch.mjs.`);
 const { chromium } = createRequire(`${process.env.PLAYWRIGHT}/`)('playwright-core');
 const [W, H] = film.size, tall = H > W, tmp = `art/film/.tmp/${name}`;
 const total = cases.length ?? cases.cases.length;
